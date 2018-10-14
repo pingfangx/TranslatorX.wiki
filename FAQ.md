@@ -1,0 +1,21 @@
+# 汉化不生效
+请检查 [使用方法] 是否正确
+
+常见原因
+* 没有将汉化包放在 lib 目录（错放在 bin）
+* 汉化包未正常下载（从 github 下载的大小不正确）
+* 操作环境需要设为中文（zh_CN）
+
+# 设置打不开
+系统原本的 resources_en.jar 被损坏，恢复该 jar 包，按正确 [使用方法] 重新使用汉化包。
+
+常见原因
+* 不需要将汉化包内容解压到 resources_en.jar 中（这是通常网上不正确的汉化包使用方法）
+* 不需要重命名替换
+
+# 汉字乱码/中文显示为框框
+当前字体不支持中文显示，请到 File → Settings → Appearance & Behavior → Appearance →  
+勾选 Override default fonts by (not recommended):
+选择 Microsoft YaHei 或者其他显示为框框的中文字体。
+
+[使用方法]: https://github.com/pingfangx/TranslatorX/wiki/Usage (使用方法)
