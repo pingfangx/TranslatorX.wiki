@@ -6,22 +6,32 @@
 # 下载
 从 [[github](https://github.com/pingfangx/jetbrains-in-chinese)]
 或者 [[百度云](https://pan.baidu.com/s/1c1UVmPa)]  
-下载汉化包（命名为 resources_zh_CN_\*.jar）
+下载软件对应的汉化包  
+命名为 `resources_zh_CN_<软件名>_<版本>.jar`
+
+## 版本通用性
+* 一般软件小版本更新时，汉化包是通用的，可以保留继续使用
+* 除 AndroidStudio 外，软件更新时会保留汉化包，更新后亦可下载新的汉化包。  
+* Android Studio 更新时会自动删除汉化包，请先备份汉化包或更新后重新下载。
 
 # 使用
 [图文教程](https://github.com/pingfangx/TranslatorX/wiki/Usage#%E5%9B%BE%E6%96%87%E6%95%99%E7%A8%8B)  
 
-将 resources_zh_CN_\*.jar ，放到安装路径的 **lib** 目录中，重启软件即可  
+将 resources_zh_CN_\*.jar ，放到软件安装路径下的 **lib** 目录中，重启软件即可  
 * 注意是 **lib** 不是 **bin**
 * 不需要重命名，不需要解压，不需要删除任何 jar 包，不会覆盖任何 jar 包
+* 软件的安装路径，如 `D:\software\JetBrains\AndroidStudio\lib`
+* 该目录下应该有一个文件: resources_en.jar 如果没有，说明没有找对路径
+* MAC 用户请在 Finder > 应用程序 中找到软件，右键 > 显示包内容
 
 # 反馈
 见常见问题。  
 如果还有疑问，可提 issue 或加群反馈。
 
-* 扣群：[663247250](https://jq.qq.com/?_wv=1027&k=5Nhkg8u)
-* 源码：[https://github.com/pingfangx/TranslatorX](https://github.com/pingfangx/TranslatorX)  
-* Issues：[https://github.com/pingfangx/TranslatorX/issues](https://github.com/pingfangx/TranslatorX/issues)
+* [扣群 663247250](https://jq.qq.com/?_wv=1027&k=5Nhkg8u)
+* [源码](https://www.pingfangx.com/xx/translation)
+* [Issues](https://github.com/pingfangx/TranslatorX/issues)
+* [支持作者](https://www.pingfangx.com/xx/translation/support)
 
 # 常见问题
 ## 汉化不生效
