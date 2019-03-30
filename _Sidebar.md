@@ -10,3 +10,4 @@
 * [汉化不生效](https://github.com/pingfangx/TranslatorX/wiki/FAQ#%E6%B1%89%E5%8C%96%E4%B8%8D%E7%94%9F%E6%95%88)
 * [设置打不开](https://github.com/pingfangx/TranslatorX/wiki/FAQ#%E8%AE%BE%E7%BD%AE%E6%89%93%E4%B8%8D%E5%BC%80)
 * [汉字乱码/中文显示为框框](https://github.com/pingfangx/TranslatorX/wiki/FAQ#%E6%B1%89%E5%AD%97%E4%B9%B1%E7%A0%81%E4%B8%AD%E6%96%87%E6%98%BE%E7%A4%BA%E4%B8%BA%E6%A1%86%E6%A1%86)
+* [汉化不完整](https://github.com/pingfangx/TranslatorX/wiki/FAQ#%E6%B1%89%E5%8C%96%E4%B8%8D%E5%AE%8C%E6%95%B4)

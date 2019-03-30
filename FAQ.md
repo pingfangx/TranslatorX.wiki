@@ -18,4 +18,10 @@
 勾选 Override default fonts by (not recommended):
 选择 Microsoft YaHei 或者其他显示为框框的中文字体。
 
+# 汉化不完整
+使用时会发现有一部分内容仍没有汉化，这是因为部分内容可能：
+* 没有从资源中文件中加载(代码写死)
+* 从插件资源中加载的(plugins)  
+主程序的资源为 resources_en.jar，绝大部分内容已完全汉化，没有汉化的部分即使汉化了，也并不会明显提升程序汉化比例，故没有汉化。
+
 [使用方法]: https://github.com/pingfangx/TranslatorX/wiki/Usage (使用方法)
