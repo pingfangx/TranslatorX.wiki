@@ -27,4 +27,4 @@
 * 从插件资源中加载的(plugins)  
 主程序的资源为 resources_en.jar，绝大部分内容已完全汉化，没有汉化的部分即使汉化了，也并不会明显提升程序汉化比例，故没有汉化。
 
-[使用方法]: https://github.com/pingfangx/TranslatorX/wiki/Usage (使用方法)
+[使用方法]: https://www.pingfangx.com/xx/translation/jetbrains/usage (使用方法)
